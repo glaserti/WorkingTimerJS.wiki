@@ -6,4 +6,4 @@ Welcome to the WorkingTimerJS wiki!
 * notify after 4 pomodori are finished
 * add a 20 min break timer?
 * ~~provide more info on the pomodoro technique~~
-* implement (optional) tick-sound
+* ~~implement (optional) tick-sound~~
